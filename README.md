@@ -1,16 +1,16 @@
 # Tip Calculator
 
-A simple comand-line tool to calculate tips and split bills.
+A simple command-line tool to calculate tips and split bills.
 
-## Useage
+## Usage
 
 ```
 python tip_calc.py
 ```
 
-You will be promted to enter the bill amount and tip percentage.
-The tool prints the tip ammount and final total.
+You will be prompted to enter the bill amount and tip percentage.
+The tool prints the tip amount and final total.
 
-## Requirments
+## Requirements
 
 - Python 3.6+
